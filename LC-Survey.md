@@ -13,4 +13,4 @@ The feature include:
 </ul>
 <h3>Further introduction</h3>
 <h4>1. Define survey color theme</h4>
-you can 
+![image](https://github.com/Whuzzup-design/LC-Survey-Image/blob/master/1111.png)
